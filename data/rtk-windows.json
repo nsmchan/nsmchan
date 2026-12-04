@@ -3,14 +3,14 @@
     "machine":  "windows-pc",
     "source":  "rtk gain -d -f json",
     "rtk":  "1.2.0",
-    "updated_at":  "2026-12-02T13:39:16Z",
+    "updated_at":  "2026-12-04T13:19:36Z",
     "net_saved":  1184,
     "summary":  {
-                    "total_commands":  53,
-                    "total_input":  7040,
-                    "total_output":  5856,
+                    "total_commands":  54,
+                    "total_input":  7095,
+                    "total_output":  5911,
                     "total_saved":  1202,
-                    "avg_savings_pct":  17.073863636363637,
+                    "avg_savings_pct":  16.9415081042988,
                     "total_time_ms":  4912,
                     "avg_time_ms":  98,
                     "oversized_excluded":  0
@@ -38,11 +38,11 @@
                   },
                   {
                       "date":  "2026-12-02",
-                      "commands":  25,
-                      "input_tokens":  5660,
-                      "output_tokens":  5205,
+                      "commands":  26,
+                      "input_tokens":  5715,
+                      "output_tokens":  5260,
                       "saved_tokens":  455,
-                      "savings_pct":  8.03886925795053,
+                      "savings_pct":  7.961504811898513,
                       "total_time_ms":  1993,
                       "avg_time_ms":  86
                   }
