@@ -3,9 +3,9 @@
   "machine": "windows-pc",
   "source": "claude-code-transcripts",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-12T15:20:08Z",
+  "updated_at": "2026-12-13T15:16:04Z",
   "first_date": "2026-09-02",
-  "last_date": "2026-12-12",
+  "last_date": "2026-12-13",
   "daily": [
     {
       "date": "2026-09-02",
@@ -86,15 +86,25 @@
       "uncached_input_tokens": 20,
       "tokens": 563486,
       "responses": 7
+    },
+    {
+      "date": "2026-12-13",
+      "input_tokens": 164660,
+      "output_tokens": 476,
+      "cached_input_tokens": 121574,
+      "cache_creation_input_tokens": 43082,
+      "uncached_input_tokens": 4,
+      "tokens": 165136,
+      "responses": 2
     }
   ],
   "totals": {
-    "input_tokens": 121848497,
-    "output_tokens": 543933,
-    "cached_input_tokens": 119563884,
-    "cache_creation_input_tokens": 2282920,
-    "uncached_input_tokens": 1693,
-    "tokens": 122392430,
-    "responses": 724
+    "input_tokens": 122013157,
+    "output_tokens": 544409,
+    "cached_input_tokens": 119685458,
+    "cache_creation_input_tokens": 2326002,
+    "uncached_input_tokens": 1697,
+    "tokens": 122557566,
+    "responses": 726
   }
 }
