@@ -3,9 +3,9 @@
   "machine": "windows-pc",
   "source": "claude-code-transcripts",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-15T13:30:18Z",
+  "updated_at": "2026-12-16T13:30:16Z",
   "first_date": "2026-09-02",
-  "last_date": "2026-12-14",
+  "last_date": "2026-12-16",
   "daily": [
     {
       "date": "2026-09-02",
@@ -106,15 +106,35 @@
       "uncached_input_tokens": 46,
       "tokens": 1566596,
       "responses": 17
+    },
+    {
+      "date": "2026-12-15",
+      "input_tokens": 5524554,
+      "output_tokens": 66237,
+      "cached_input_tokens": 4970040,
+      "cache_creation_input_tokens": 554364,
+      "uncached_input_tokens": 150,
+      "tokens": 5590791,
+      "responses": 64
+    },
+    {
+      "date": "2026-12-16",
+      "input_tokens": 37731517,
+      "output_tokens": 233804,
+      "cached_input_tokens": 36879629,
+      "cache_creation_input_tokens": 851300,
+      "uncached_input_tokens": 588,
+      "tokens": 37965321,
+      "responses": 263
     }
   ],
   "totals": {
-    "input_tokens": 123568786,
-    "output_tokens": 555376,
-    "cached_input_tokens": 121185537,
-    "cache_creation_input_tokens": 2381506,
-    "uncached_input_tokens": 1743,
-    "tokens": 124124162,
-    "responses": 743
+    "input_tokens": 166824857,
+    "output_tokens": 855417,
+    "cached_input_tokens": 163035206,
+    "cache_creation_input_tokens": 3787170,
+    "uncached_input_tokens": 2481,
+    "tokens": 167680274,
+    "responses": 1070
   }
 }
